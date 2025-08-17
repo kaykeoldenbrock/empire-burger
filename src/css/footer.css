@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+footer .last-nav {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  margin-left: 375px;
+  margin-right: 375px;
+}
+
+.last-nav .redes-s a img {
+  transition: 0.3s;
+}
+
+.last-nav .redes-s a:hover img {
+  transform: scale(1.1);
+}
+
+.last-nav .nav-link.active {
+  font-weight: 700;
+}
+
+footer p {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(2, 14, 31, 0.69);
+}
+
+footer .copy {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: rgba(2, 14, 31, 0.69);
+}
+
+footer hr {
+  height: 1px;
+  background-color: rgba(29, 6, 5, 0.15);
+  width: 60%;
+  border: none;
+  opacity: 1;
+  margin: 2rem auto;
+}
+
+@media (max-width: 991px) {
+  footer .last-nav {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}

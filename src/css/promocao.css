@@ -1,0 +1,277 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+section.promocao {
+  margin-top: 64px;
+  padding-bottom: 50px;
+}
+
+.promocao h2 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.promocao p {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.promocao .ofertas {
+  display: grid;
+  grid-template:
+    "burguer-pro batata-pro" 200px
+    "burguer-pro sorvete-pro" 200px / 770px 370.96px;
+  gap: 30px;
+  justify-content: center;
+}
+
+.ofertas .burguer-pro {
+  grid-area: burguer-pro;
+}
+
+.ofertas .batata-pro {
+  grid-area: batata-pro;
+}
+
+.ofertas .sorvete-pro {
+  grid-area: sorvete-pro;
+}
+
+.ofertas .infos-ofer-1 {
+  grid-area: burguer-pro;
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 25px;
+  color: rgb(255, 255, 255, 0.9);
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.ofertas .infos-ofer-1 span {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: rgb(255, 255, 255, 0.69);
+}
+
+.ofertas .infos-ofer-2 {
+  grid-area: batata-pro;
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: rgba(29, 6, 5, 0.9);
+  margin-top: 10px;
+  margin-left: 15px;
+}
+
+.ofertas .infos-ofer-2 span {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.ofertas .infos-ofer-3 {
+  grid-area: sorvete-pro;
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: rgba(29, 6, 5, 0.9);
+  margin-top: 10px;
+  margin-left: 15px;
+}
+
+.ofertas .infos-ofer-3 span {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.ofertas .span-ofer {
+  grid-area: burguer-pro;
+  place-self: end end;
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 23px;
+  color: rgba(255, 255, 255, 0.69);
+  margin-right: 20px;
+  margin-bottom: 0;
+}
+
+.ofertas .span-ofer span {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 42px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.card-timer {
+  border-radius: 12px;
+  margin-left: 375px;
+  margin-top: 64px;
+}
+
+.card-timer-body img {
+  max-width: 94.83px;
+  height: 94.83px;
+}
+
+.card-timer-body .card-title {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 25px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.card-timer-body .card-text {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.timer-comment {
+  margin-top: 64px;
+}
+
+.timer-comment p {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.timer-comment h3 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 28.02px;
+}
+
+.promocao .ofertas-especiais {
+  margin-left: 375px;
+}
+
+@media (max-width: 991px) {
+  section.promocao {
+    margin-top: 30px;
+    padding-bottom: 50px;
+  }
+
+  .promocao .ofertas-especiais {
+    margin-left: 56px;
+  }
+
+  .ofertas-v2 .ofer-1 {
+    background-image: url(../imagens/oferta-01-v2.png);
+    width: 380px;
+    height: 213px;
+  }
+
+  .ofer-1 p {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-size: 20.5px;
+    color: rgba(255, 255, 255, 0.9);
+    margin-top: 10px;
+    margin-left: 20px;
+  }
+
+  .ofer-1 p span {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-size: 18.44px;
+    color: rgba(255, 255, 255, 0.69);
+  }
+
+  .ofer-1 .span {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-size: 10.91px;
+    color: rgba(255, 255, 255, 0.69);
+    justify-self: end;
+    margin-top: 85px;
+    margin-right: 20px;
+  }
+
+  .ofer-1 .span span {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-size: 19.93px;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .ofertas-v2 .ofer-2 {
+    background-image: url(../imagens/oferta-02-v2.png);
+    width: 380px;
+    height: 205px;
+  }
+
+  .ofer-2 p {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-size: 20.5px;
+    color: rgba(29, 6, 5, 0.9);
+    margin-top: 10px;
+    margin-left: 20px;
+  }
+
+  .ofer-2 p span {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-size: 18.44px;
+    color: rgba(29, 6, 5, 0.69);
+  }
+
+  .ofertas-v2 .ofer-3 {
+    background-image: url(../imagens/oferta-03-v2.png);
+    width: 380px;
+    height: 206px;
+  }
+
+  .ofer-3 p {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-size: 20.5px;
+    color: rgba(29, 6, 5, 0.9);
+    margin-top: 10px;
+    margin-left: 20px;
+  }
+
+  .ofer-3 p span {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-size: 18.44px;
+    color: rgba(29, 6, 5, 0.69);
+  }
+
+  .promocao h2 {
+    font-size: 25px;
+  }
+
+  .card-timer {
+    margin-left: 0;
+    margin-top: 37.94px;
+  }
+
+  .card-timer-body img {
+    max-width: 73px;
+    height: 73px;
+  }
+
+  .card-timer-body .card-title {
+    font-size: 18px;
+  }
+
+  .card-timer-body .card-text {
+    font-weight: 400;
+    font-size: 14px;
+  }
+
+  .timer-comment h3 {
+    font-size: 41.02px;
+  }
+}

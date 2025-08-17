@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+.navbar-custom-transparent {
+  background-color: rgba(59, 32, 11, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.font-nav {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.font-nav .nav-link.active {
+  font-weight: 700;
+}
+
+.font-nav .d-flex .btn:not(:last-child) {
+  transition: 0.2s;
+}
+
+.font-nav .d-flex .btn:not(:last-child):hover {
+  transform: scale(1.1);
+}
+
+.font-nav .d-flex .btn:last-child a {
+  color: black;
+}
+
+.offcanvas.offcanvas-end {
+  background-color: rgb(248, 245, 244);
+  height: 100vh;
+  width: 80%;
+  opacity: 1;
+  padding: 1rem;
+  z-index: 1050;
+}
+
+.offcanvas-body .navbar-nav .nav-item .nav-link {
+  font-size: 1.15rem;
+  font-weight: 700;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.offcanvas-body .d-flex.flex-column .btn {
+  background-color: #b3a299;
+  border-radius: 25px;
+  padding: 10px 20px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  border: 1px solid #968984;
+  transition: 0.2s;
+}
+
+.offcanvas-body .d-flex.flex-column .btn:hover {
+  transform: scale(1.1);
+  background-color: #9c8a81;
+  border: 1px solid #7e706a;
+}
+
+.offcanvas-body .d-flex.flex-column .btn:last-child {
+  background-color: rgb(226, 162, 73);
+  border: 1px solid rgb(194, 140, 65);
+  padding: 10px 15px;
+}
+
+.offcanvas-body .d-flex.flex-column .btn:last-child:hover {
+  background-color: rgba(245, 176, 79);
+  border: 1px solid rgb(196, 124, 23);
+}
+
+.offcanvas-body .d-flex.flex-column .btn:last-child img {
+  margin-right: 10px;
+}
+
+.offcanvas-body .d-flex.flex-column .btn:last-child a {
+  color: rgb(61, 26, 4);
+}

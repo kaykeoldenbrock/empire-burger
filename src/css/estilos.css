@@ -1,0 +1,20 @@
+body {
+  background-color: rgba(250, 243, 242, 1);
+  background-image: url(../imagens/Banner-Empire-Burguer.jpg);
+  background-size: contain;
+  background-position: top center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 50vh;
+  height: auto;
+}
+
+section[id] {
+  scroll-margin-top: 100px;
+}
+
+@media (max-width: 991px) {
+  body {
+    background-image: url(../imagens/Banner-Empire-Burger-mobile.png);
+  }
+}

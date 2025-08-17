@@ -1,0 +1,186 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+.nossa-realeza .cabecalho-depoimentos {
+  margin-left: 383px;
+}
+
+.cabecalho-depoimentos h2 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.cabecalho-depoimentos p {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(29, 6, 5, 0.69);
+  margin: 0;
+}
+
+.nossa-realeza #carrosselDepoimentosLg {
+  margin: 0 370px;
+  height: 250px;
+}
+
+.nossa-realeza h4 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: rgba(29, 6, 5, 0.9);
+  margin: 0;
+}
+
+#carrosselDepoimentosLg .depoimento {
+  color: rgba(99, 83, 82, 1);
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  -webkit-line-clamp: 4;
+}
+
+.nossa-realeza .usuario-depoimento p {
+  font-size: 12px;
+}
+
+.nossa-realeza img {
+  width: 48.5px;
+  height: 48.5px;
+}
+
+#carrosselDepoimentosLg .card-custom {
+  width: 370px;
+  height: 178px;
+  box-shadow: 0 4px 25px rgba(60, 35, 13, 0.1);
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  padding: 11px 18px 11px;
+  opacity: 60%;
+}
+
+#carrosselDepoimentosLg .card-custom:hover {
+  opacity: 65%;
+  box-shadow: 0 2px 15px rgba(178, 155, 132, 0.5);
+}
+
+#carrosselDepoimentosLg .card-custom.card-active-custom {
+  box-shadow: 0 4px 25px rgba(178, 155, 132, 0.5);
+  opacity: 100%;
+  transition: 0.5s;
+  transform: scale(1.02);
+}
+
+.nossa-realeza .row {
+  width: fit-content;
+  margin-inline: auto;
+}
+
+.nossa-realeza .col {
+  padding-inline: 6px;
+}
+
+.nossa-realeza .carousel-indicators {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  margin-bottom: 16px;
+}
+
+.nossa-realeza .carousel-indicators button {
+  background-color: rgb(255, 255, 255);
+  width: 47.46px;
+  height: 4px;
+  border: none;
+  margin: 0 2px;
+  pointer-events: auto !important;
+  z-index: 100;
+}
+
+.nossa-realeza .carousel-indicators button.active {
+  background-color: rgba(255, 173, 13, 1);
+}
+
+@media (max-width: 991px) {
+  .nossa-realeza {
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+
+  .nossa-realeza .cabecalho-depoimentos {
+    margin-left: 3rem;
+    margin-right: 3rem;
+  }
+
+  .cabecalho-depoimentos h2 {
+    font-size: 25px;
+  }
+
+  .nossa-realeza .depoimentos-scrollable {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    cursor: grab;
+    width: 100%;
+    overflow-y: hidden !important;
+    scroll-snap-type: x mandatory;
+  }
+
+  .depoimentos-scrollable-inner {
+    display: flex;
+    flex-wrap: nowrap;
+    padding-inline: 3.3rem;
+    width: fit-content;
+    min-width: 100%;
+  }
+
+  .depoimentos-scrollable-inner .depoimento {
+    color: rgba(99, 83, 82, 1);
+    margin-bottom: 12px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: 5;
+  }
+
+  .depoimentos-scrollable-inner .card-custom {
+    flex: 0 0 auto;
+    margin-right: 15px;
+    scroll-snap-align: center;
+    width: 326px;
+    height: 212px;
+    box-shadow: 0 4px 25px rgba(60, 35, 13, 0.1);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 11px 18px 11px;
+    opacity: 60%;
+    white-space: normal;
+  }
+
+  .depoimentos-scrollable-inner .card-custom.card-active-custom {
+    box-shadow: 0 4px 25px rgba(178, 155, 132, 0.5);
+    opacity: 100%;
+    transition: 0.5s;
+    transform: scale(1.02);
+  }
+
+  .depoimentos-scrollable::-webkit-scrollbar {
+    height: 12px;
+  }
+
+  .depoimentos-scrollable::-webkit-scrollbar-track {
+    background: rgb(255, 255, 255, 0.69);
+    border-radius: 10px;
+  }
+
+  .depoimentos-scrollable::-webkit-scrollbar-thumb {
+    background: rgba(255, 173, 13, 0.69);
+    border-radius: 10px;
+  }
+
+  .depoimentos-scrollable::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 173, 13);
+  }
+}

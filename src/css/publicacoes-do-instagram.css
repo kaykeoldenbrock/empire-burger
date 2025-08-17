@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+.publicacoes-do-instagram {
+  margin-top: 118px;
+}
+
+.publicacoes-do-instagram h2 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.publicacoes-do-instagram p {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(29, 6, 5, 0.69);
+  text-align: center;
+}
+
+.publicacoes-do-instagram .publis-marquee-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+.publis-marquee-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 412px;
+  background: linear-gradient(to right, rgb(20, 20, 17), transparent);
+  z-index: 1;
+}
+
+.publis-marquee-container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 412px;
+  background: linear-gradient(to left, rgb(20, 20, 17), transparent);
+  z-index: 1;
+}
+
+.publis-marquee-container .inner-publis {
+  display: flex;
+  white-space: nowrap;
+  animation: publis-marquee 150s linear infinite;
+  animation-play-state: paused;
+}
+
+.publis-marquee-container:hover .inner-publis {
+  animation-play-state: running;
+}
+
+.publis-marquee-container:hover::before {
+  width: 712px;
+}
+
+.publis-marquee-container:hover::after {
+  width: 712px;
+}
+
+.publicacoes-do-instagram .marquee-container {
+  width: 100%;
+  background-color: rgba(245, 154, 27, 1);
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.publicacoes-do-instagram .marquee-content {
+  white-space: nowrap;
+  display: inline-block;
+  animation: marquee 60s linear infinite;
+  line-height: 1;
+}
+
+.marquee-content span {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 28.02px;
+  color: rgba(29, 6, 5, 0.9);
+  text-transform: uppercase;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes publis-marquee {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 991px) {
+  .publicacoes-do-instagram {
+    margin-top: 78px;
+  }
+
+  .publicacoes-do-instagram h2 {
+    font-size: 25px;
+  }
+
+  .publis-marquee-container::before {
+    width: 89px;
+  }
+
+  .publis-marquee-container::after {
+    width: 89px;
+  }
+
+  .publis-marquee-container .inner-publis-sm {
+    display: flex;
+    white-space: nowrap;
+    animation: publis-marquee 150s linear infinite;
+    animation-play-state: paused;
+  }
+
+  .publis-marquee-container:hover .inner-publis-sm {
+    animation-play-state: running;
+  }
+
+  .publis-marquee-container:hover::before {
+    width: 189px;
+  }
+
+  .publis-marquee-container:hover::after {
+    width: 189px;
+  }
+
+  .inner-publis-sm img {
+    width: 240px;
+    height: 150px;
+  }
+
+  .publicacoes-do-instagram .marquee-container {
+    padding: 1px 0;
+  }
+
+  .marquee-content span {
+    font-size: 13.67px;
+  }
+}

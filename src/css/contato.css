@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+section.contato {
+  margin-top: 90.3px;
+  padding-bottom: 50px;
+}
+
+.contato h2 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.contato p {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+@media (max-width: 991px) {
+  section.contato {
+    margin-top: 64.23px;
+    padding-bottom: 0;
+  }
+
+  .contato h2 {
+    font-size: 25px;
+  }
+}

@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+section.home {
+  margin-top: 157.71px;
+  padding-bottom: 50px;
+}
+
+.home .banner-home {
+  margin-left: 375px;
+}
+
+.home h3 {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: 22.86px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.home h1 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 77.65px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.home span {
+  color: rgba(245, 154, 27, 1);
+}
+
+.home p {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 22.86px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.home mark {
+  background-color: rgba(245, 154, 27, 1);
+  color: rgba(29, 6, 5, 0.69);
+  font-weight: bold;
+  border-radius: 8px;
+  padding-bottom: 2px;
+  padding-top: 0px;
+}
+
+.home button {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: 22.86px;
+}
+
+.card-benefits {
+  border-radius: 12px;
+  margin-top: 91.81px;
+}
+
+.card-benefits-body img {
+  max-width: 31px;
+  height: 31px;
+}
+
+.card-benefits-body .card-title {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.card-benefits-body .card-text {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(29, 6, 5, 0.6);
+  backdrop-filter: blur(10px);
+}
+
+.brand-benefits {
+  background-color: rgba(250, 226, 203, 1);
+  padding: 15px;
+  border-radius: 50px;
+}
+
+@media (max-width: 991px) {
+  section.home {
+    margin-top: 111px;
+  }
+
+  .home h3 {
+    font-size: 18px;
+  }
+
+  .home .banner-home {
+    margin-left: 45px;
+  }
+
+  .home h1 {
+    font-size: 53.35px;
+  }
+
+  .home p {
+    font-size: 16px;
+  }
+
+  .home button {
+    font-size: 16px;
+  }
+
+  .card-benefits {
+    margin-top: 539.66px;
+  }
+}

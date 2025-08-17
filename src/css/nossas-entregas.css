@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+.nossas-entregas .banner-entregas {
+  display: flex;
+  align-items: center;
+  background-color: rgba(250, 226, 203, 0.9);
+  border-radius: 35px 154px 154px 35px;
+  width: 570px;
+  height: 308.15px;
+  margin-top: 165px;
+}
+
+.nossas-entregas .tipos-entrega {
+  margin-top: 150px;
+  margin-left: 30px;
+}
+
+.nossas-entregas .tipos-entrega h2 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.tipos-entrega .card {
+  width: 569.45px;
+  height: 90px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.tipos-entrega .card:hover {
+  box-shadow: 0 4px 40px 0 rgba(178, 155, 132, 0.5);
+}
+
+.tipos-entrega .card .vr {
+  height: 60%;
+  margin: auto 0;
+}
+
+.tipos-entrega .card .card-title {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.tipos-entrega .card .card-text {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.simbolo-entrega {
+  background-color: rgba(250, 226, 203, 1);
+  padding: 15px;
+  border-radius: 50px;
+}
+
+.nossas-entregas .card-entrega {
+  margin-top: 131.35px;
+}
+
+.img-card-entrega {
+  background-color: rgba(29, 6, 5, 0.2);
+  padding: 15px 25px;
+  border-radius: 50px;
+}
+
+.card-entrega-body .card-title {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 25px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.card-entrega-body .card-text {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.card-entrega-body button {
+  background-color: rgba(250, 228, 208, 1);
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-size: 18px;
+  color: rgba(244, 49, 39, 1);
+  transition: 0.3s;
+}
+
+.card-entrega-body button:hover {
+  background-color: rgb(241, 208, 195);
+  box-shadow: 0px 3px 20px 0 rgb(160, 91, 87);
+  transform: scale(1.03);
+}
+
+.card-entrega-body .button-pedido {
+  margin-left: 325px;
+}
+
+@media (max-width: 991px) {
+  .nossas-entregas .banner-entregas {
+    width: 380px;
+    height: 205.44px;
+    margin-top: 180px;
+  }
+
+  .nossas-entregas .tipos-entrega {
+    margin-top: 140px;
+    margin-left: 0;
+  }
+
+  .nossas-entregas .tipos-entrega h2 {
+    font-size: 25px;
+  }
+
+  .tipos-entrega .card {
+    width: 380px;
+  }
+
+  .tipos-entrega .card .card-title {
+    font-size: 18px;
+    margin-bottom: 0;
+  }
+
+  .tipos-entrega .card .card-text {
+    font-size: 14px;
+  }
+
+  .nossas-entregas .card-entrega {
+    margin-top: 76.35px;
+  }
+
+  .card-entrega-body .card-title {
+    font-size: 18px;
+  }
+
+  .card-entrega-body .card-text {
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  .card-entrega-body button {
+    font-size: 16px;
+    padding: 8px 92px;
+  }
+
+  .card-entrega-body .button-pedido {
+    margin-left: 0;
+  }
+}

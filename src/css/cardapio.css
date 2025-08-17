@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+section.cardapio {
+  justify-content: center;
+  display: grid;
+  grid-template-columns: 945px 1fr;
+  grid-template-rows: 576px;
+}
+
+.cardapio .banner-cardapio {
+  background-image: url("../imagens/back-cardapio.png");
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.cardapio .txt-banner {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: end;
+  align-self: center;
+  margin-right: 100px;
+}
+
+.txt-banner h1 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 41.42px;
+  color: rgba(59, 32, 11, 1);
+}
+
+.txt-banner h1 mark {
+  color: rgba(59, 32, 11, 1);
+  background-color: rgba(245, 154, 27, 1);
+  border-radius: 8px;
+  padding-top: 0;
+  padding-bottom: 2px;
+}
+
+.txt-banner p {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.txt-banner button {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  text-transform: capitalize;
+}
+
+.cardapio .fundo-cardapio {
+  background-color: rgba(59, 32, 11, 1);
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.cardapio .itens-cardapio {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: start;
+  align-self: center;
+  margin-left: 31px;
+}
+
+.itens-cardapio h2 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: rgba(245, 154, 27, 1);
+}
+
+.itens-cardapio .item-cardapio {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: rgba(250, 228, 208, 1);
+}
+
+.item-cardapio h3 {
+  font-size: 20px;
+}
+
+.itens-cardapio .info-item {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 991px) {
+  section.cardapio {
+    grid-template-columns: 1fr;
+    grid-template-rows: 239px 466px;
+  }
+
+  .cardapio .banner-cardapio {
+    background-image: url("../imagens/back-cardapio-v2.png");
+  }
+
+  .cardapio .fundo-cardapio {
+    background-color: rgba(59, 32, 11, 1);
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .txt-banner h1 {
+    font-size: 25px;
+  }
+
+  .txt-banner p {
+    font-size: 14px;
+  }
+
+  .cardapio .itens-cardapio {
+    grid-column: 1;
+    grid-row: 2;
+    margin-left: 0px;
+    justify-self: center;
+  }
+
+  .itens-cardapio h2 {
+    font-size: 25px;
+  }
+
+  .itens-cardapio .info-item {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="./src/css/reset.css" />
+    <link rel="stylesheet" href="./src/css/estilos.css" />
+    <link rel="stylesheet" href="./src/css/navegacao.css" />
+    <link rel="stylesheet" href="./src/css/home.css" />
+    <link rel="stylesheet" href="./src/css/promocao.css" />
+    <link rel="stylesheet" href="./src/css/cardapio.css" />
+    <link rel="stylesheet" href="./src/css/atendimento.css" />
+    <link rel="stylesheet" href="./src/css/nossa-realeza.css" />
+    <link rel="stylesheet" href="./src/css/publicacoes-do-instagram.css" />
+    <link rel="stylesheet" href="./src/css/nossas-entregas.css" />
+    <link rel="stylesheet" href="./src/css/contato.css" />
+    <link rel="stylesheet" href="./src/css/footer.css" />
+
+    <title>Empire Burguer</title>
+  </head>
+  <body>
+    <nav class="navbar fixed-top navbar-expand-lg navbar-custom-transparent">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img
+            src="./src/imagens/Logo-Empire-Burguer.png"
+            alt="Logo Empire Burguer"
+          />
+        </a>
+        <button
+          class="navbar-toggler d-lg-none"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="offcanvas offcanvas-end d-lg-none"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <img
+              src="./src/imagens/Logo-Empire-Burguer.png"
+              class="offcanvas-title"
+              id="offcanvasNavbarLabel"
+              alt="Marca Empire Burguer"
+            />
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="btn-close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#promocao">Promoção</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#cardapio">Cardapio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#nossaRealeza">Comentario</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contato">Contato</a>
+              </li>
+            </ul>
+            <div class="d-flex flex-column mt-3">
+              <button class="btn">
+                <a href="https://www.ifood.com.br/" target="_blank"
+                  ><img src="./src/imagens/Logo-ifood.png" alt="Logo ifood"
+                /></a>
+              </button>
+              <button class="btn">
+                <a href="https://www.instagram.com/" target="_blank">
+                  <img
+                    src="./src/imagens/instagram-brands.png"
+                    alt="Logo Instagram"
+                  />
+                </a>
+              </button>
+              <button class="btn">
+                <a href="https://www.whatsapp.com/" target="_blank">
+                  <img
+                    src="./src/imagens/whatsapp-brands.png"
+                    alt="Logo Whatsapp"
+                  />
+                  Contato
+                </a>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="collapse navbar-collapse d-none d-lg-flex font-nav"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav ms-5">
+            <li class="nav-item ms-4">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item ms-1">
+              <a class="nav-link" href="#promocao">Promoção</a>
+            </li>
+            <li class="nav-item ms-1">
+              <a class="nav-link" href="#cardapio">Cardapio</a>
+            </li>
+            <li class="nav-item ms-1">
+              <a class="nav-link" href="#nossaRealeza">Comentario</a>
+            </li>
+            <li class="nav-item ms-1">
+              <a class="nav-link" href="#contato">Contato</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center ms-auto">
+            <button class="btn p-0 me-2">
+              <a href="https://www.ifood.com.br/" target="_blank"
+                ><img src="./src/imagens/Logo-ifood.png" alt="Logo ifood"
+              /></a>
+            </button>
+            <button class="btn p-0 me-2">
+              <a href="https://www.instagram.com/" target="_blank">
+                <img
+                  src="./src/imagens/instagram-brands.png"
+                  alt="Logo Instagram"
+                />
+              </a>
+            </button>
+            <div class="vr me-2 border border-1 border-dark opacity-5"></div>
+            <button class="btn btn-warning px-3 py-1 d-flex align-items-center">
+              <a href="https://www.whatsapp.com/" target="_blank">
+                <img
+                  src="./src/imagens/whatsapp-brands.png"
+                  class="me-2"
+                  alt="Logo Whatsapp"
+                />
+                Contato
+              </a>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <section class="home" id="home">
+      <div class="banner-home">
+        <h3>Uma nova experiência!</h3>
+        <h1>KING <span>BURGER</span></h1>
+        <p>
+          Para quem tem um
+          <mark>Apetite de um REI!</mark>
+        </p>
+        <button class="btn btn-danger px-4 py-2">Compar Agora</button>
+      </div>
+      <div class="container d-flex justify-content-center">
+        <div class="card card-benefits border border-0 shadow">
+          <div
+            class="card-body card-benefits-body d-flex flex-column align-items-center justify-items-center flex-lg-row my-2 mx-lg-4 mx-4"
+          >
+            <div class="d-flex align-items-center">
+              <div class="brand-benefits">
+                <img
+                  src="./src/imagens/burguer-brands.png"
+                  alt="Símbolo Hambúrguer"
+                />
+              </div>
+              <div class="ms-4">
+                <h3 class="card-title">ARTESANAL</h3>
+                <p class="card-text">
+                  Nossas receitas são<br />feitas com todo cuidado
+                </p>
+              </div>
+            </div>
+            <hr class="d-lg-none w-100 my-3" />
+            <div
+              class="vr border border-1 border-secondary opacity-5 mx-5 d-none d-lg-block"
+            ></div>
+            <div class="d-flex align-items-center me-4 me-lg-0">
+              <div class="brand-benefits">
+                <img src="./src/imagens/phone-brands.png" alt="Símbolo Fone" />
+              </div>
+              <div class="ms-4">
+                <h3 class="card-title">ATENDIMENTO</h3>
+                <p class="card-text">Totalmente<br />personalizado</p>
+              </div>
+            </div>
+            <hr class="d-lg-none w-100 my-3" />
+            <div
+              class="vr border border-1 border-secondary opacity-5 mx-5 d-none d-lg-block"
+            ></div>
+            <div class="d-flex align-items-center">
+              <div class="brand-benefits">
+                <img
+                  src="./src/imagens/delivery-brands.png"
+                  alt="Símbolo Delivery"
+                />
+              </div>
+              <div class="ms-4">
+                <h3 class="card-title">DELIVERY SPEED</h3>
+                <p class="card-text">Entregamos menos de<br />45 minutos</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="promocao" id="promocao">
+      <div class="ofertas-especiais">
+        <h2>OFERTAS ESPECIAIS</h2>
+        <p>
+          Aproveite todas as nossas ofertas, fiquem de olho<span
+            class="d-none d-lg-inline"
+            >s abertos,</span
+          ><br class="d-lg-none" />
+          porque sempre estamos mudando o nosso cardapio.
+        </p>
+      </div>
+      <div class="ofertas d-none d-lg-grid">
+        <img
+          src="./src/imagens/oferta-01.png"
+          class="burguer-pro"
+          alt="Oferta 1"
+        />
+        <p class="infos-ofer-1">
+          BURGER IMPERIAL+BATATA<br /><span>250kg</span>
+        </p>
+        <p class="span-ofer">Apenas<br /><span>HOJE</span></p>
+        <img
+          src="./src/imagens/oferta-02.png"
+          class="batata-pro"
+          alt="Oferta 2"
+        />
+        <p class="infos-ofer-2">BATATA<br /><span>150kg</span></p>
+        <img
+          src="./src/imagens/oferta-03.png"
+          class="sorvete-pro"
+          alt="Oferta 3"
+        />
+        <p class="infos-ofer-3">SORVETE<br /><span>50kg</span></p>
+      </div>
+      <div class="ofertas-v2 d-flex flex-column align-items-center d-lg-none">
+        <div class="ofer-1">
+          <p>BURGER PRIME+BATATA<br /><span>250kg</span></p>
+          <p class="span">Apenas<br /><span>HOJE</span></p>
+        </div>
+        <div class="ofer-2 mt-2">
+          <p>BATATA<br /><span>150kg</span></p>
+        </div>
+        <div class="ofer-3 mt-2">
+          <p>SORVETE<br /><span>50kg</span></p>
+        </div>
+      </div>
+      <div class="d-flex flex-column align-items-center flex-lg-row">
+        <div class="card card-timer text-bg-danger border border-0 shadow">
+          <div
+            class="card-body card-timer-body d-flex align-items-center justify-items-center my-2 mx-1 mx-lg-4"
+          >
+            <img src="./src/imagens/timer-brands.png" alt="Símbolo Timer" />
+            <div class="vr border border-1 border-dark opacity-5 mx-3"></div>
+            <div>
+              <h3 class="card-title">HORÁRIO DE FUNCIONAMENTO</h3>
+              <p class="card-text">
+                Segunda<span class="d-none d-lg-inline">-feira</span> a
+                sexta<span class="d-none d-lg-inline">-feira</span>: 17h00 -
+                23h00
+              </p>
+              <p class="card-text">Sabado a Domingo: 18h30 - 23h00</p>
+            </div>
+          </div>
+        </div>
+        <div class="timer-comment ms-lg-5 align-content-center">
+          <p>Não esqueça de marcar a gente no Instagram:</p>
+          <h3 class="text-danger text-center text-lg-start">#EMPIREBURGER</h3>
+        </div>
+      </div>
+    </section>
+    <section class="cardapio" id="cardapio">
+      <div class="banner-cardapio"></div>
+      <div class="txt-banner">
+        <h1>
+          ESCOLHA O SEU COMBO <br />
+          IMPERIAL, <mark>PEÇA AGORA!</mark>
+        </h1>
+        <p>
+          Temos vários tipos de pratos para a nossa realeza, fique <br />
+          esperto porque temos sempre promoção!
+        </p>
+        <button class="btn btn-danger px-4 py-2">ver cardápio completo</button>
+      </div>
+      <div class="fundo-cardapio"></div>
+      <div class="itens-cardapio"></div>
+    </section>
+    <section class="atendimento" id="atendimento">
+      <div
+        class="d-flex flex-column align-items-center d-lg-flex flex-lg-row justify-content-lg-center align-items-lg-center"
+      >
+        <div class="banner-atendimento d-none d-lg-flex align-items-lg-end">
+          <img
+            src="./src/imagens/banner-atendimento.png"
+            class="ms-5"
+            alt="Banner Atendimento"
+          />
+        </div>
+        <div class="banner-atendimento d-lg-none">
+          <img
+            src="./src/imagens/banner-atendimento-v2.png"
+            class="ms-5"
+            alt="Banner Atendimento"
+          />
+        </div>
+        <div class="info-atendimento">
+          <h1>
+            ATENDIMENTO <br />
+            <mark>PERSONALIZADO</mark>
+          </h1>
+          <p>
+            Todos os nossos clientes são tratados como rei e <br />
+            rainha, com a nossa culinaria artesanal.
+          </p>
+          <button class="btn btn-danger px-4 py-2">cardápio imperial</button>
+        </div>
+      </div>
+      <hr />
+    </section>
+    <section class="nossa-realeza" id="nossaRealeza">
+      <div class="cabecalho-depoimentos">
+        <h2>NOSSA REALEZA</h2>
+        <p>A satisfação de nossos clientes em primeiro lugar!</p>
+      </div>
+      <div id="carrosselDepoimentosLg" class="carousel slide d-none d-lg-block">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row justify-content-center"></div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center"></div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center"></div>
+          </div>
+        </div>
+        <div class="carousel-indicators d-flex justify-content-center">
+          <button
+            type="button"
+            data-bs-target="#carrosselDepoimentosLg"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carrosselDepoimentosLg"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carrosselDepoimentosLg"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+      </div>
+      <div class="depoimentos-scrollable d-lg-none">
+        <div class="depoimentos-scrollable-inner"></div>
+      </div>
+    </section>
+    <section class="publicacoes-do-instagram" id="publicacoesDoInstagram">
+      <div class="d-flex flex-column align-items-center">
+        <h2>PUBLICAÇÕES DO INSTAGRAM</h2>
+        <p>
+          Todos os nossos clientes são tratados como rei e
+          <br class="d-flex d-lg-none" />rainha, com a nossa culinaria
+          artesanal.
+        </p>
+      </div>
+      <div>
+        <div class="publis-marquee-container d-none d-lg-flex">
+          <a href="https://www.instagram.com/" target="_blank">
+            <div class="inner-publis">
+              <img src="./src/imagens/publi-1.jpg" alt="Publi 1" />
+              <img src="./src/imagens/publi-2.jpg" alt="Publi 2" />
+              <img src="./src/imagens/publi-3.jpg" alt="Publi 3" />
+              <img src="./src/imagens/publi-4.jpg" alt="Publi 4" />
+              <img src="./src/imagens/publi-5.jpg" alt="Publi 5" />
+              <img src="./src/imagens/publi-6.jpg" alt="Publi 6" />
+              <img src="./src/imagens/publi-7.jpg" alt="Publi 7" />
+              <img src="./src/imagens/publi-8.jpg" alt="Publi 8" />
+              <img src="./src/imagens/publi-1.jpg" alt="Publi 1" />
+              <img src="./src/imagens/publi-2.jpg" alt="Publi 2" />
+              <img src="./src/imagens/publi-3.jpg" alt="Publi 3" />
+              <img src="./src/imagens/publi-4.jpg" alt="Publi 4" />
+              <img src="./src/imagens/publi-5.jpg" alt="Publi 5" />
+              <img src="./src/imagens/publi-6.jpg" alt="Publi 6" />
+              <img src="./src/imagens/publi-7.jpg" alt="Publi 7" />
+              <img src="./src/imagens/publi-8.jpg" alt="Publi 8" />
+            </div>
+          </a>
+        </div>
+        <div class="publis-marquee-container d-flex d-lg-none">
+          <a href="https://www.instagram.com/" target="_blank">
+            <div class="inner-publis-sm">
+              <img src="./src/imagens/publi-3.jpg" alt="Publi 3" />
+              <img src="./src/imagens/publi-4.jpg" alt="Publi 4" />
+              <img src="./src/imagens/publi-5.jpg" alt="Publi 5" />
+              <img src="./src/imagens/publi-6.jpg" alt="Publi 6" />
+              <img src="./src/imagens/publi-3.jpg" alt="Publi 3" />
+              <img src="./src/imagens/publi-4.jpg" alt="Publi 4" />
+              <img src="./src/imagens/publi-5.jpg" alt="Publi 5" />
+              <img src="./src/imagens/publi-6.jpg" alt="Publi 6" />
+            </div>
+          </a>
+        </div>
+        <div class="marquee-container">
+          <div class="marquee-content">
+            <span
+              >• #empireburger • #empireburger • #empireburger • #empireburger •
+              #empireburger • #empireburger • #empireburger • #empireburger •
+              #empireburger</span
+            >
+            <span
+              >• #empireburger • #empireburger • #empireburger • #empireburger •
+              #empireburger • #empireburger • #empireburger • #empireburger •
+              #empireburger</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="nossas-entregas" id="nossasEntregas">
+      <div
+        class="d-flex flex-column align-items-center d-lg-flex flex-lg-row justify-content-lg-center align-items-lg-center"
+      >
+        <div class="banner-entregas d-none d-lg-flex align-items-lg-center">
+          <img
+            src="./src/imagens/banner-entregas.png"
+            class="ms-4 mb-5"
+            alt="Banner Entrega"
+          />
+        </div>
+        <div class="banner-entregas d-lg-none">
+          <img
+            src="./src/imagens/banner-entregas-v2.png"
+            class="ms-4 mb-5"
+            alt="Banner Entrega"
+          />
+        </div>
+        <div class="tipos-entrega">
+          <h2 class="mb-3">NOSSAS ENTREGAS</h2>
+          <div class="card border border-0">
+            <div class="d-flex flex-row align-items-center">
+              <div class="simbolo-entrega ms-4">
+                <img
+                  src="./src/imagens/whatsapp-brands-v2.png"
+                  alt="Logo Whatsapp"
+                />
+              </div>
+              <div
+                class="vr border border-1 border-secondary opacity-5 ms-3 me-2"
+              ></div>
+              <div class="card-body">
+                <h3 class="card-title">WHATSAPP</h3>
+                <p class="card-text">
+                  Vamos direto ao ponto, sem perder tempo!
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card border border-0 mt-2">
+            <div class="d-flex flex-row align-items-center">
+              <div class="simbolo-entrega ms-4">
+                <img
+                  src="./src/imagens/delivery-brands.png"
+                  alt="Símbolo Delivery"
+                />
+              </div>
+              <div
+                class="vr border border-1 border-secondary opacity-5 ms-3 me-2"
+              ></div>
+              <div class="card-body">
+                <h3 class="card-title">ENTREGA</h3>
+                <p class="card-text">
+                  Entregamos menos de 45 minutos na porta da sua casa!
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card border border-0 mt-2">
+            <div class="d-flex flex-row align-items-center">
+              <div class="simbolo-entrega ms-4">
+                <img
+                  src="./src/imagens/icecream-brands.png"
+                  alt="Símbolo Sorvete"
+                />
+              </div>
+              <div
+                class="vr border border-1 border-secondary opacity-5 ms-3 me-2"
+              ></div>
+              <div class="card-body">
+                <h3 class="card-title">SOBREMESA</h3>
+                <p class="card-text">
+                  Pedidos acima de 100 reais, ganham brindes.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card border border-0 mt-2">
+            <div class="d-flex flex-row align-items-center">
+              <div class="simbolo-entrega ms-4">
+                <img src="./src/imagens/Logo-ifood-v3.png" alt="Logo ifood" />
+              </div>
+              <div
+                class="vr border border-1 border-secondary opacity-5 ms-3 me-2"
+              ></div>
+              <div class="card-body">
+                <h3 class="card-title">IFOOD</h3>
+                <p class="card-text">Nossa loja é Top 1 da região!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container d-flex justify-content-center">
+        <div class="card card-entrega text-bg-danger border border-0 shadow">
+          <div
+            class="card-body card-entrega-body d-flex flex-column align-items-center d-lg-flex flex-lg-row justify-content-lg-center align-items-lg-center mx-3 my-1"
+          >
+            <div class="img-card-entrega">
+              <img
+                src="./src/imagens/cellphone-brands.png"
+                alt="Símbolo Telefone"
+              />
+            </div>
+            <hr
+              class="d-lg-none w-100 my-3 border border-1 border-dark opacity-5"
+            />
+            <div
+              class="vr border border-1 border-dark opacity-5 mx-3 d-none d-lg-block"
+            ></div>
+            <div class="d-flex flex-column align-items-center">
+              <h3 class="card-title me-lg-5">FAÇA O SEU PEDIDO AGORA MESMO!</h3>
+              <p class="card-text text-center text-lg-start ms-lg-2">
+                Venha saborear a melhor experiência de
+                <br class="d-inline d-lg-none" />
+                hamburguenses artesanal
+                <br class="d-none d-lg-inline" />
+                do <strong>Empires Burger</strong>,
+                <br class="d-inline d-lg-none" />
+                com temática medieval!
+              </p>
+            </div>
+            <div class="button-pedido mt-4 mt-lg-0">
+              <button>SOLICITAR PEDIDO</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="contato justify-content-center" id="contato">
+      <div class="text-center">
+        <h2>ONDE FICA O NOSSO CASTELO</h2>
+        <p>Estaremos de portas abertas para a nossa realeza.</p>
+      </div>
+      <div class="mt-4 d-none d-lg-block text-center">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d914.8085045389626!2d-46.63347629693152!3d-23.488078986021247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cef7b5281b99f3%3A0x763c800703e85c88!2sR.%20Augusto%20Tolle%20-%20Santana%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1752365070637!5m2!1spt-BR!2sbr"
+          width="1891"
+          height="207"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+      <div class="mt-4 d-block d-lg-none text-center">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.2345651043174!2d-46.6356436238899!3d-23.488059278850283!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cef7b5281b99f3%3A0x763c800703e85c88!2sR.%20Augusto%20Tolle%20-%20Santana%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1752561727993!5m2!1spt-BR!2sbr"
+          width="374"
+          height="207"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section>
+    <footer class="mt-3">
+      <nav class="navbar navbar-expand-lg last-nav py-3">
+        <div class="container-fluid flex-column flex-lg-row">
+          <a class="navbar-brand mb-2 mb-lg-0 order-0 order-lg-0" href="#">
+            <img
+              src="./src/imagens/Logo-Empire-Burguer-v2.png"
+              alt="Logo Empire Burger"
+            />
+          </a>
+          <hr class="d-lg-none my-2" />
+          <div
+            class="redes-s d-flex order-1 order-lg-2 my-2 mb-lg-0 flex-row justify-content-center justify-content-lg-end"
+          >
+            <button class="btn p-0 me-3">
+              <a href="https://www.ifood.com.br/" target="_blank"
+                ><img src="./src/imagens/Logo-ifood-v2.png" alt="Logo ifood"
+              /></a>
+            </button>
+            <button class="btn p-0">
+              <a href="https://www.instagram.com/" target="_blank">
+                <img
+                  src="./src/imagens/instagram-brands-v2.png"
+                  alt="Logo Instagram"
+                />
+              </a>
+            </button>
+          </div>
+          <hr class="d-lg-none order-2 my-2" />
+          <ul
+            class="navbar-nav flex-column align-items-center justify-items-center flex-lg-row justify-content-lg-center me-lg-auto order-3 order-lg-1"
+          >
+            <li class="nav-item ms-lg-5 text-center">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item ms-lg-3 text-center">
+              <a class="nav-link" href="#contato">Localização</a>
+            </li>
+            <li class="nav-item ms-lg-3 text-center">
+              <a class="nav-link" href="#cardapio">Cardapio</a>
+            </li>
+            <li class="nav-item ms-lg-3 text-center">
+              <a class="nav-link" href="#nossasEntregas">Sobre</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+      <hr class="my-0" />
+      <div class="d-flex justify-content-center py-3">
+        <p>
+          2022 &copy; EmpireBurger.
+          <span class="copy">Todos os direitos reservados.</span>
+        </p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="./src/js/api.js"></script>
+    <script src="./src/js/index.js"></script>
+  </body>
+</html>

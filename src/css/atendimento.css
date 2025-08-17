@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&display=swap");
+
+section.atendimento {
+  margin-top: 72px;
+}
+
+.atendimento .banner-atendimento {
+  display: flex;
+  align-items: end;
+  background-color: rgba(250, 226, 203, 0.9);
+  border-radius: 35px 154px 154px 35px;
+  width: 570px;
+  height: 308.15px;
+  margin-top: 150px;
+}
+
+.atendimento .info-atendimento {
+  margin-left: 25px;
+  margin-top: 150px;
+}
+
+.info-atendimento h1 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 41.72px;
+  color: rgba(29, 6, 5, 0.9);
+}
+
+.info-atendimento h1 mark {
+  color: rgba(29, 6, 5, 0.9);
+  background-color: rgba(245, 154, 27, 1);
+  border-radius: 8px;
+  padding-top: 0;
+  padding-bottom: 2px;
+}
+
+.info-atendimento p {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 20.86px;
+  color: rgba(29, 6, 5, 0.69);
+}
+
+.info-atendimento .btn {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: 23.47px;
+  text-transform: capitalize;
+}
+
+.atendimento hr {
+  height: 1px;
+  background-color: rgba(29, 6, 5, 0.15);
+  width: 60%;
+  border: none;
+  opacity: 1;
+  margin: 9rem auto 8rem;
+}
+
+@media (max-width: 991px) {
+  section.atendimento {
+    margin-top: 28px;
+  }
+
+  .atendimento .banner-atendimento {
+    width: 378.04px;
+    height: 204.38px;
+  }
+
+  .atendimento .info-atendimento {
+    margin-left: 0;
+    margin-top: 30px;
+  }
+
+  .info-atendimento h1 {
+    font-size: 25px;
+  }
+
+  .info-atendimento p {
+    font-size: 16px;
+  }
+
+  .info-atendimento .btn {
+    font-size: 16px;
+  }
+
+  .atendimento hr {
+    width: 85%;
+    margin: 5rem auto 5rem;
+  }
+}
